@@ -1,0 +1,6 @@
+*.beam
+*.ez
+*.trace
+/build
+_*
+erl_crash.dump
